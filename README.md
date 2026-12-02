@@ -31,4 +31,4 @@ I work in n8n, Zapier, Notion and AI tools, and I build apps AI-assisted with Cl
 
 - Portfolio: [Notion](https://app.notion.com/p/dldionisio/Portfolio-40078edb176c814ab9fecc75a06b0051)
 - LinkedIn: [linkedin.com/in/dldionisio](https://www.linkedin.com/in/dldionisio)
-- Open to remote, project-based work. [FILL IN: part-time, full-time, or both]
+- Open to remote, project-based work, part-time or full-time.

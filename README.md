@@ -27,10 +27,6 @@ I work in n8n, Zapier, Notion and AI tools, and I build apps AI-assisted with Cl
 - I keep sensitive data out of third-party services when it doesn't need to be there.
 - Each project comes with a README so your team can run it without me.
 
-## Results
-
-[FILL IN: 1 to 3 real numbers, e.g. hours saved per week, workflows running for clients, leads processed per month]
-
 ## Let's talk
 
 - Portfolio: [Notion](https://app.notion.com/p/dldionisio/Portfolio-40078edb176c814ab9fecc75a06b0051)

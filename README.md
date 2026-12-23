@@ -30,7 +30,7 @@ I work in n8n, Zapier, Notion and AI tools, and I build apps AI-assisted with Cl
 | [Iloilo City Load Dropping Map](https://github.com/siuu3p/iloilo-load-dropping-map) | Replays 197 power outages across 31 feeders and shows how many hours each of the city's 180 barangays went dark. [Live map](https://siuu3p.github.io/iloilo-load-dropping-map/) · [Case study](https://dldionisio.github.io/work/iloilo-load-dropping-map/) | Leaflet, Python, Google Sheets |
 | [Operations KPI Dashboard](https://dldionisio.github.io/work/operations-kpi-dashboard/) | One-page café dashboard: sales, average order value, daily targets and four charts. Built on sample data | Google Sheets |
 | [Notion Operations Hub](https://dldionisio.github.io/work/notion-operations-hub/) | Linked Projects, Tasks, SOP Library and Meeting Notes, with progress rollups and due-date formulas. Shown with sample content | Notion |
-| [Café POS System](https://github.com/siuu3p/Cafe-POS-System) (in progress) | Point of sale for small cafés: PIN sign-in, orders, refunds, a sales dashboard and an order-completed webhook for n8n or Zapier. [Case study](https://dldionisio.github.io/work/cafe-pos-system/) | React, TypeScript, Express, PostgreSQL |
+| [Café POS System](https://github.com/siuu3p/Cafe-POS-System) | Point of sale for small cafés: PIN sign-in, orders, refunds, a sales dashboard and an order-completed webhook for n8n or Zapier. [Live demo, no PIN needed](https://cafe-pos-7xli.onrender.com/) · [Case study](https://dldionisio.github.io/work/cafe-pos-system/) | React, TypeScript, Express, PostgreSQL |
 
 ## How I work
 

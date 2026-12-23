@@ -3,23 +3,34 @@
 Remote Operations & Automation Specialist based in Iloilo City, Philippines (UTC+8).
 
 I build automations and small business tools that take repetitive work off a team's plate.
+Before that, I spent about 10 years running operations and programs, so I start with how the work actually gets done.
 I work in n8n, Zapier, Notion and AI tools, and I build apps AI-assisted with Claude Code.
+
+**[See my portfolio and case studies](https://dldionisio.github.io/)**
+
+- 1,000+ people reached through training
+- 20+ partner relationships managed
+- 300+ attendee event led
 
 ## What I can help with
 
 - **Lead intake:** form to clean lead, duplicate check, logging to Sheets or Notion, auto-reply and an alert for hot leads
 - **AI support inbox:** draft replies from your own knowledge base, with risky requests sent to a person for approval first
 - **Monitoring and alerts:** daily checks on competitor pricing pages, with an alert only when something changes
+- **Dashboards and Notion systems:** KPI dashboards in Google Sheets, and linked projects, tasks and SOPs in Notion
 - **Internal tools:** POS, budgeting and form-filling apps built around how your team already works
 
 ## Featured work
 
 | Project | What it does | Built with |
 |---|---|---|
-| [n8n workflows](https://github.com/siuu3p/n8n-workflows) | Three workflows: lead intake, an AI customer support agent with Slack approvals, and competitive pricing alerts | n8n, OpenAI, Gmail, Slack, Notion, Google Sheets, Postgres |
-| [RFA Form Filler](https://github.com/siuu3p/rfa-form-filler) | Fills all 70 fields of California's DWC Form RFA in the browser. I rebuilt it from a Zapier and PDF.co version so patient data never leaves the user's computer. [Live demo](https://siuu3p.github.io/rfa-form-filler/) | JavaScript, pdf-lib |
-| [Café POS Philippines](https://github.com/siuu3p/Cafe-POS-Philippines) | Point of sale for Philippine cafés: peso pricing, Manila business day, VAT settings and an end-of-day report | React, TypeScript, Express, PostgreSQL |
-| [SmartBudget](https://github.com/siuu3p/smartbudget) | Shared household budget in pesos. Two people, separate sign-ins, one set of data | Next.js, Supabase |
+| [n8n workflows](https://github.com/siuu3p/n8n-workflows) | Three workflows: lead intake, an AI customer support agent with Slack approvals, and competitive pricing alerts. [Lead intake case study](https://dldionisio.github.io/work/lead-intake-automation/) | n8n, OpenAI, Gmail, Slack, Notion, Google Sheets, Postgres |
+| [RFA Form Filler](https://github.com/siuu3p/rfa-form-filler) | Fills all 70 fields of California's DWC Form RFA in the browser. I rebuilt it from a Zapier and PDF.co version so patient data never leaves the user's computer. [Live demo](https://siuu3p.github.io/rfa-form-filler/) · [Case study](https://dldionisio.github.io/work/rfa-form-filler/) | JavaScript, pdf-lib |
+| [Iloilo City Load Dropping Map](https://github.com/siuu3p/iloilo-load-dropping-map) | Replays 197 power outages across 31 feeders and shows how many hours each of the city's 180 barangays went dark. [Live map](https://siuu3p.github.io/iloilo-load-dropping-map/) · [Case study](https://dldionisio.github.io/work/iloilo-load-dropping-map/) | Leaflet, Python, Google Sheets |
+| [Operations KPI Dashboard](https://dldionisio.github.io/work/operations-kpi-dashboard/) | One-page café dashboard: sales, average order value, daily targets and four charts. Built on sample data | Google Sheets |
+| [Notion Operations Hub](https://dldionisio.github.io/work/notion-operations-hub/) | Linked Projects, Tasks, SOP Library and Meeting Notes, with progress rollups and due-date formulas. Shown with sample content | Notion |
+| [Café POS System](https://github.com/siuu3p/Cafe-POS-System) (in progress) | Point of sale for small cafés: PIN sign-in, orders, refunds, a sales dashboard and an order-completed webhook for n8n or Zapier. [Case study](https://dldionisio.github.io/work/cafe-pos-system/) | React, TypeScript, Express, PostgreSQL |
+| SmartBudget (private code) | Shared household budget in pesos. Two people, separate sign-ins, one set of data | Next.js, Supabase |
 
 ## How I work
 
@@ -29,6 +40,6 @@ I work in n8n, Zapier, Notion and AI tools, and I build apps AI-assisted with Cl
 
 ## Let's talk
 
-- Portfolio: [Notion](https://app.notion.com/p/dldionisio/Portfolio-40078edb176c814ab9fecc75a06b0051)
+- Portfolio: [dldionisio.github.io](https://dldionisio.github.io/)
 - LinkedIn: [linkedin.com/in/dldionisio](https://www.linkedin.com/in/dldionisio)
 - Open to remote, project-based work, part-time or full-time.
